@@ -144,4 +144,8 @@ The legacy Bevy desktop app remains in `crates/navigator-legacy/` for local use 
 
 ## License
 
-Licensed under the [MIT License](LICENSE).
+Original project work in this revision is source-available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Planet textures, data, footage and other third-party assets keep their original terms.
+
+[Earlier versions](https://github.com/djmango/solar-system-navigator/tree/fdb915f49c33d04bb70e138fc8ddb8c700ea119d) retain their original terms. Third-party rights and notices are unchanged.
+
+New original contributions must be offered under MITNC-1.0 unless agreed otherwise in writing. Identify third-party material and its license when submitting.

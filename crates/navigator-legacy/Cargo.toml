@@ -4,7 +4,7 @@ description = "Legacy Bevy desktop/WASM app (preserved for reference)"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
-license.workspace = true
+license-file.workspace = true
 
 [lib]
 crate-type = ["cdylib", "rlib"]
